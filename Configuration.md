@@ -1,3 +1,4 @@
+## Default configuration
 config files are written in [toml](https://toml.io/). your configuration can be saved in `$XDG_CONFIG_HOME/meowfetch/meow.conf` or `$HOME/.meow.conf`. Because both of the mentioned paths require environment variables, there is also a fallback path:
 
 | platform | fallback path    |
